@@ -19,27 +19,24 @@ export function Hero() {
           Available for new projects
         </div>
         <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-foreground leading-[1.1]">
-          Hi, I'm <span className="text-primary">Zurisky Aqsa Firmansyah (Aruga)</span>
+          Hi, I'm <span className="text-primary">Zurisky Aqsa Firmansyah</span>
         </h1>
-        <h2 className="text-2xl md:text-3xl font-semibold text-emerald-600 dark:text-emerald-400">
-          Full-Stack Web Developer
-        </h2>
         <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl leading-relaxed">
-          Informatics student with hands-on experience in modern full-stack web development and active involvement in organizational leadership.
+          Web Developer & Informatics Student focused on building clean, high-performance digital experiences.
         </p>
         <div className="flex items-center gap-2 text-muted-foreground">
           <MapPin className="h-4 w-4" />
-          <span className="text-sm font-medium">Bandung City, Indonesia</span>
+          <span className="text-sm font-medium">Bandung, Indonesia</span>
         </div>
         <div className="flex flex-col sm:flex-row gap-4 pt-4">
           <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground group" asChild>
             <a href="#projects">
-              View Projects
+              View Work
               <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
             </a>
           </Button>
-          <Button size="lg" variant="outline" className="rounded-full hover:bg-secondary transition-colors" asChild>
-            <a href="mailto:zurizky.ayudish7@gmail.com">Get in touch</a>
+          <Button size="lg" variant="outline" className="rounded-full hover:bg-secondary transition-colors">
+            <a href="mailto:hello@zurisky.com">Get in touch</a>
           </Button>
         </div>
       </motion.div>

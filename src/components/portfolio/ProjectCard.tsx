@@ -13,53 +13,34 @@ interface ProjectCardProps {
 export function ProjectCard({ title, description, techStack, link, github }: ProjectCardProps) {
   return (
     <motion.div
-      whileHover={{ 
-        y: -8,
-        transition: { type: 'spring', stiffness: 400, damping: 17 }
-      }}
-      className="h-full"
+      whileHover={{ y: -5 }}
+      transition={{ type: 'spring', stiffness: 300 }}
     >
-      <Card className="h-full flex flex-col overflow-hidden bg-card border-border/50 hover:border-emerald-500/50 hover:shadow-2xl hover:shadow-emerald-500/10 transition-colors duration-300">
-        <CardHeader className="pb-3">
-          <CardTitle className="flex items-center justify-between gap-4">
-            <span className="text-xl font-bold tracking-tight truncate">{title}</span>
-            <div className="flex items-center gap-3 shrink-0">
+      <Card className="h-full flex flex-col overflow-hidden bg-card border-border/50 hover:border-emerald-500/50 hover:shadow-xl hover:shadow-emerald-500/5 transition-all">
+        <CardHeader>
+          <CardTitle className="flex items-center justify-between">
+            <span className="text-xl font-bold tracking-tight">{title}</span>
+            <div className="flex gap-2">
               {github && (
-                <a 
-                  href={github} 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="text-muted-foreground hover:text-foreground transition-colors p-1"
-                  aria-label="View Source on GitHub"
-                >
+                <a href={github} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground">
                   <Github className="h-5 w-5" />
                 </a>
               )}
-              <a 
-                href={link} 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                className="text-muted-foreground hover:text-primary transition-colors p-1"
-                aria-label="View Live Project"
-              >
+              <a href={link} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
                 <ExternalLink className="h-5 w-5" />
               </a>
             </div>
           </CardTitle>
         </CardHeader>
-        <CardContent className="flex-1 pb-4">
-          <p className="text-sm text-muted-foreground leading-relaxed line-clamp-4">
+        <CardContent className="flex-1">
+          <p className="text-sm text-muted-foreground leading-relaxed line-clamp-3">
             {description}
           </p>
         </CardContent>
-        <CardFooter className="pt-0">
-          <div className="flex flex-wrap gap-2 mt-auto">
+        <CardFooter>
+          <div className="flex flex-wrap gap-2">
             {techStack.map((tech) => (
-              <Badge 
-                key={tech} 
-                variant="outline" 
-                className="text-[10px] font-bold tracking-wider uppercase bg-secondary/30 border-emerald-500/10 hover:border-emerald-500/30 transition-colors"
-              >
+              <Badge key={tech} variant="outline" className="text-[10px] font-bold tracking-wider uppercase bg-secondary/50">
                 {tech}
               </Badge>
             ))}

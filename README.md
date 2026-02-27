@@ -1,6 +1,6 @@
 # Cloudflare React Starter
 
-[![[cloudflarebutton]]](https://developers.cloudflare.com/workers/)
+[![[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Aqsa55312/zurisky-portfolio-professional-minimalist-portfolio)]](https://developers.cloudflare.com/workers/)
 
 A production-ready **React + TypeScript** starter template powered by **Cloudflare Workers**. Features **Shadcn UI**, **Tailwind CSS**, **React Router**, **Vite**, and a **Hono** backend for API routes. Perfect for modern SPAs, dashboards, and full-stack apps.
 
@@ -135,7 +135,7 @@ function Dashboard() {
    ```
    Or use the **[Deploy to Cloudflare]** button:
 
-   [![[cloudflarebutton]]](https://developers.cloudflare.com/workers/)
+   [![[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Aqsa55312/zurisky-portfolio-professional-minimalist-portfolio)]](https://developers.cloudflare.com/workers/)
 
 **Custom Domain**: Update `wrangler.jsonc` → `wrangler deploy`.
 

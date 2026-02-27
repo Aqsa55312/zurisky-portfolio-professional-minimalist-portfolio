@@ -8,7 +8,7 @@ export function Education() {
           <GraduationCap className="h-6 w-6 text-primary" />
           <h2 className="text-2xl font-bold tracking-tight">Education</h2>
         </div>
-        <div className="p-6 rounded-2xl bg-card border shadow-sm">
+        <div className="p-6 rounded-2xl bg-card border shadow-sm hover:border-emerald-500/30 transition-colors">
           <div className="space-y-1">
             <h3 className="font-bold text-lg">Universitas Logistik dan Bisnis Internasional (ULBI)</h3>
             <p className="text-primary font-medium">Diploma Teknik Informatika</p>
@@ -24,13 +24,18 @@ export function Education() {
           <Users className="h-6 w-6 text-primary" />
           <h2 className="text-2xl font-bold tracking-tight">Organizations</h2>
         </div>
-        <div className="p-6 rounded-2xl bg-card border shadow-sm">
-          <div className="space-y-1">
-            <h3 className="font-bold text-lg">Majelis Permusyawaratan Mahasiswa (MPM KEMA)</h3>
-            <p className="text-primary font-medium">Koordinator Komisi 2</p>
+        <div className="p-6 rounded-2xl bg-card border shadow-sm hover:border-emerald-500/30 transition-colors">
+          <div className="flex justify-between items-start mb-2">
+            <div className="space-y-1">
+              <h3 className="font-bold text-lg">Majelis Permusyawaratan Mahasiswa (MPM KEMA)</h3>
+              <p className="text-primary font-medium">Koordinator Komisi 2</p>
+            </div>
+            <span className="text-[10px] uppercase tracking-tighter font-bold text-muted-foreground bg-secondary px-2 py-1 rounded">
+              Oct 2023 - Present
+            </span>
           </div>
           <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-            Leading a team of 8 members responsible for legislative coordination and organizational oversight within the student government.
+            Leading a team of 8 members responsible for legislative coordination and organizational oversight for the student government. Focusing on policy auditing and internal accountability.
           </p>
         </div>
       </div>

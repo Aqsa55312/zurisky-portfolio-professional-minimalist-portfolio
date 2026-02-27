@@ -2,24 +2,24 @@ import React from 'react';
 import { motion } from 'framer-motion';
 const EXPERIENCES = [
   {
-    role: 'Web Developer',
+    role: 'Full-Stack Web Developer (Internship)',
     company: 'PT POS PERSERO',
     period: 'Aug 2025 - Nov 2025',
     metrics: [
       { label: 'Workflow Efficiency', value: '40%' },
-      { label: 'Technologies', value: 'Flask, MySQL' }
+      { label: 'Logistics Focus', value: 'Tracking' }
     ],
-    description: 'Developed internal systems to optimize logistics tracking and warehouse management.'
+    description: 'Developed internal systems to optimize logistics tracking and warehouse management. Improved data processing speed and inventory accuracy for nation-wide operations.'
   },
   {
-    role: 'Web Developer',
+    role: 'Lead Web Developer',
     company: 'PixelDege',
     period: 'Feb 2025 - Present',
     metrics: [
       { label: 'Search Visibility', value: '60%' },
       { label: 'Completed Projects', value: '12+' }
     ],
-    description: 'Lead developer for diverse client projects ranging from landing pages to complex e-commerce platforms.'
+    description: 'Serving as the lead developer for diverse client projects ranging from conversion-focused landing pages to complex e-commerce platforms. Focused on high SEO performance and accessibility.'
   }
 ];
 export function Experience() {
@@ -36,7 +36,7 @@ export function Experience() {
             transition={{ delay: idx * 0.1 }}
             className="relative pl-8 border-l border-emerald-500/20"
           >
-            <div className="absolute left-[-5px] top-1.5 h-2.5 w-2.5 rounded-full bg-primary" />
+            <div className="absolute left-[-5.5px] top-1.5 h-2.5 w-2.5 rounded-full bg-primary ring-4 ring-background" />
             <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-4 mb-4">
               <div>
                 <h3 className="text-xl font-bold text-foreground">{exp.role}</h3>
@@ -49,7 +49,7 @@ export function Experience() {
             <p className="text-muted-foreground mb-6 max-w-2xl leading-relaxed">
               {exp.description}
             </p>
-            <div className="flex flex-wrap gap-6">
+            <div className="flex flex-wrap gap-8">
               {exp.metrics.map((metric) => (
                 <div key={metric.label} className="space-y-1">
                   <p className="text-xs uppercase tracking-wider text-muted-foreground font-bold">{metric.label}</p>
